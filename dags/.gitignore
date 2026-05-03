@@ -1,0 +1,12 @@
+# Environnement
+.env
+*.pyc
+__pycache__/
+# Logs Airflow
+logs/
+# Config Airflow générée
+config/
+# Plugins
+plugins/
+# Docker volumes
+postgres-db-volume/
